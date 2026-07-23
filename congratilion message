@@ -1,0 +1,2 @@
+word="congratilion"
+print(word.upper())
